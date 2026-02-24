@@ -1,0 +1,97 @@
+/* FUNDO ANIMADO */
+body{
+  margin:0;
+  padding-top:80px;
+  font-family:Arial, sans-serif;
+  color:white;
+  overflow-x:hidden;
+  background:linear-gradient(-45deg,#140022,#2b0066,#1a0033,#3d007a);
+  background-size:400% 400%;
+  animation:gradiente 12s ease infinite;
+}
+
+@keyframes gradiente{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* MENU FIXO */
+.menu{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(20,0,40,0.95);
+  backdrop-filter:blur(10px);
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 0 20px #a020f0;
+  z-index:1000;
+}
+
+.menu a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.menu a:hover{
+  color:#d580ff;
+  text-shadow:0 0 10px #d580ff;
+}
+
+/* Destaque página ativa */
+.menu a.active{
+  color:#d580ff;
+  border-bottom:2px solid #d580ff;
+}
+
+.logo{
+  font-size:18px;
+  color:#d580ff;
+  font-weight:bold;
+  text-shadow:0 0 15px #a020f0;
+}
+
+/* SEÇÕES */
+.section{
+  padding:40px 20px;
+  text-align:center;
+}
+
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+
+.card{
+  background:rgba(31,0,61,0.85);
+  backdrop-filter:blur(8px);
+  padding:25px;
+  width:300px;
+  border-radius:15px;
+  box-shadow:0 0 20px rgba(160,32,240,0.4);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 0 30px rgba(160,32,240,0.7);
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+  .cards{
+    flex-direction:column;
+    align-items:center;
+  }
+  .card{
+    width:90%;
+  }
+}
